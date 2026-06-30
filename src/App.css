@@ -1,0 +1,45 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: #f5f7f2; color: #1f2d22; }
+button { cursor: pointer; border: none; border-radius: 10px; font-weight: 700; transition: 0.2s ease; }
+button:hover { transform: translateY(-1px); }
+button:disabled { cursor: not-allowed; opacity: 0.65; transform: none; }
+.hero-page { min-height: 100vh; background-image: linear-gradient(rgba(0, 0, 0, .55), rgba(0, 0, 0, .55)), url('https://images.unsplash.com/photo-1485955900006-10f4d324d411?auto=format&fit=crop&w=1800&q=80'); background-size: cover; background-position: center; }
+.hero-overlay { min-height: 100vh; display: flex; align-items: center; justify-content: center; flex-direction: column; padding: 30px; gap: 24px; }
+.hero-content { text-align: center; color: white; max-width: 760px; }
+.hero-content h1 { font-size: clamp(3rem, 8vw, 6rem); margin: 0 0 16px; }
+.hero-content p { font-size: 1.35rem; line-height: 1.6; }
+.hero-content button, .cart-actions button, .empty-cart button { padding: 14px 26px; background: #2f7d32; color: white; font-size: 1rem; }
+.about-card { background: rgba(255, 255, 255, 0.92); max-width: 900px; padding: 28px; border-radius: 22px; box-shadow: 0 16px 40px rgba(0,0,0,.25); }
+.about-card h2 { margin-top: 0; }
+.navbar { position: sticky; top: 0; z-index: 10; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 16px 32px; background: #173d20; color: white; box-shadow: 0 4px 20px rgba(0,0,0,.15); }
+.brand { display: flex; align-items: center; gap: 8px; color: white; background: transparent; font-size: 1.2rem; }
+.nav-links { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.nav-links button { color: white; background: rgba(255,255,255,.12); padding: 10px 14px; }
+.cart-link { position: relative; display: flex; align-items: center; gap: 8px; }
+.cart-count { background: #f9c74f; color: #173d20; min-width: 24px; height: 24px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; padding: 0 6px; }
+.products-page, .cart-page { width: min(1180px, 94%); margin: 0 auto; padding: 36px 0; }
+.products-page h1, .cart-page h1 { text-align: center; font-size: 2.6rem; margin-bottom: 8px; }
+.section-subtitle { text-align: center; color: #617064; margin-bottom: 34px; }
+.category-section { margin-bottom: 44px; }
+.category-section h2 { border-left: 6px solid #2f7d32; padding-left: 12px; }
+.plant-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 22px; }
+.plant-card { background: white; border-radius: 20px; overflow: hidden; box-shadow: 0 8px 24px rgba(0,0,0,.1); display: flex; flex-direction: column; }
+.plant-card img { width: 100%; height: 190px; object-fit: cover; }
+.plant-info { padding: 18px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+.plant-info h3 { margin: 0; }
+.plant-info p { color: #58685b; flex: 1; }
+.plant-info strong { font-size: 1.2rem; color: #2f7d32; }
+.plant-info button { padding: 12px; background: #2f7d32; color: white; }
+.plant-info button:disabled { background: #7a7a7a; }
+.cart-summary { display: flex; justify-content: space-between; gap: 20px; background: white; padding: 20px; border-radius: 18px; box-shadow: 0 8px 24px rgba(0,0,0,.08); flex-wrap: wrap; }
+.cart-list { display: grid; gap: 18px; margin: 24px 0; }
+.cart-item { display: grid; grid-template-columns: 130px 1fr auto; gap: 20px; align-items: center; background: white; padding: 18px; border-radius: 18px; box-shadow: 0 8px 24px rgba(0,0,0,.08); }
+.cart-item img { width: 130px; height: 110px; object-fit: cover; border-radius: 14px; }
+.cart-details h3 { margin-top: 0; }
+.quantity-controls { display: flex; align-items: center; gap: 10px; }
+.quantity-controls button { width: 34px; height: 34px; background: #2f7d32; color: white; font-size: 1.1rem; }
+.quantity-controls span { font-weight: 800; min-width: 20px; text-align: center; }
+.remove-btn { background: #c0392b; color: white; padding: 12px 16px; }
+.cart-actions { display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; }
+.empty-cart { text-align: center; background: white; padding: 40px; border-radius: 18px; box-shadow: 0 8px 24px rgba(0,0,0,.08); }
+@media (max-width: 720px) { .navbar { flex-direction: column; align-items: flex-start; padding: 16px; } .cart-item { grid-template-columns: 1fr; } .cart-item img { width: 100%; height: 220px; } }

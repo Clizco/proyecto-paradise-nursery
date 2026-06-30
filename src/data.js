@@ -1,0 +1,12 @@
+export const plants = [
+  { id: 1, name: 'Snake Plant', price: 18, category: 'Low Maintenance', description: 'Hardy indoor plant that tolerates low light and little water.', image: 'https://images.unsplash.com/photo-1593691509543-c55fb32e5cee?auto=format&fit=crop&w=900&q=80' },
+  { id: 2, name: 'ZZ Plant', price: 22, category: 'Low Maintenance', description: 'Glossy leaves and excellent resistance for beginners.', image: 'https://images.unsplash.com/photo-1632207691143-643e2a9a9361?auto=format&fit=crop&w=900&q=80' },
+  { id: 3, name: 'Peace Lily', price: 25, category: 'Flowering Plants', description: 'Elegant white blooms and deep green leaves for interior spaces.', image: 'https://images.unsplash.com/photo-1598880940080-ff9a29891b85?auto=format&fit=crop&w=900&q=80' },
+  { id: 4, name: 'Anthurium', price: 28, category: 'Flowering Plants', description: 'Bright tropical flowers that add color to any room.', image: 'https://images.unsplash.com/photo-1620803366004-119b57f54cd6?auto=format&fit=crop&w=900&q=80' },
+  { id: 5, name: 'Boston Fern', price: 16, category: 'Air Purifying', description: 'Lush fern that helps freshen indoor air and loves humidity.', image: 'https://images.unsplash.com/photo-1597055181300-e3633a917222?auto=format&fit=crop&w=900&q=80' },
+  { id: 6, name: 'Spider Plant', price: 14, category: 'Air Purifying', description: 'Classic air-purifying plant with arching striped leaves.', image: 'https://images.unsplash.com/photo-1604762524889-3e2fcc145683?auto=format&fit=crop&w=900&q=80' },
+  { id: 7, name: 'Monstera Deliciosa', price: 35, category: 'Tropical Plants', description: 'Large split leaves that create a bold tropical look.', image: 'https://images.unsplash.com/photo-1614594075920-b5b41d89bba4?auto=format&fit=crop&w=900&q=80' },
+  { id: 8, name: 'Fiddle Leaf Fig', price: 40, category: 'Tropical Plants', description: 'Statement plant with broad violin-shaped leaves.', image: 'https://images.unsplash.com/photo-1509423350716-97f2360af343?auto=format&fit=crop&w=900&q=80' },
+  { id: 9, name: 'Aloe Vera', price: 12, category: 'Succulents', description: 'Easy-care succulent known for its thick healing leaves.', image: 'https://images.unsplash.com/photo-1596547609652-9cf5d8c620a5?auto=format&fit=crop&w=900&q=80' },
+  { id: 10, name: 'Jade Plant', price: 15, category: 'Succulents', description: 'Compact succulent with thick rounded leaves.', image: 'https://images.unsplash.com/photo-1593482892290-f54927ae2b7f?auto=format&fit=crop&w=900&q=80' },
+];
